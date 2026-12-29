@@ -13,7 +13,7 @@ DRY_RUN = os.getenv("DRY_RUN", "").lower() in ("1", "true", "yes")
 MINIVER = os.getenv("MINIVER")
 SPLENV_REF = os.getenv("SPLENV_REF")
 
-BUCKET_NAME = "eups-prod"
+BUCKET_NAME = "jenkins-prod-build-eups-prod"
 GCS_PREFIX = f"gs://{BUCKET_NAME}"
 INDEX_FILE = "index.json"
 

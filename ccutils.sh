@@ -45,7 +45,7 @@ cc::check_sys_cc() {
 cc::check_scl_collection() {
   local collection=${1?collection is required}
 
-  scl --list | grep --quiet "$collection"
+  grep --quiet "$collection" < <(scl --list)
 }
 
 # source "quietly", ignoring -o xtrace
