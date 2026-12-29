@@ -5,7 +5,7 @@ set -xeo pipefail
 ROOT_DIR="$(dirname "$(pwd)")"
 LSSTSW_DIR="${ROOT_DIR}/lsstsw"
 
-GCP_BUCKET="gs://eups-lsstsw-cache"
+GCP_BUCKET="gs://jenkins-prod-build-eups-lsstsw-cache"
 
 fail() {
   echo "$1" >&2

@@ -9,7 +9,7 @@ set -xeo pipefail
 # never transferred. Every architecture variant present under the source tag is
 # promoted.
 
-GCP_BUCKET="gs://eups-lsstsw-cache"
+GCP_BUCKET="gs://jenkins-prod-build-eups-lsstsw-cache"
 
 fail() {
   echo "$1" >&2
